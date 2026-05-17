@@ -1,0 +1,32 @@
+schema = "judicial-record-part-record-1"
+record_slug = "brown-v-board-of-education-1954"
+record_status = "draft"
+
+[case]
+case_name = "Brown v. Board of Education"
+short_name = "Brown"
+decision_year = "1954"
+citation = "347 U.S. 483"
+court = "Supreme Court of the United States"
+jurisdiction = "us-federal-supreme"
+
+[record_identity]
+record_id = "JR.US.SCOTUS.BROWN_V_BOARD_1954"
+record_family = "judicial-record"
+implementation = "us-federal-supreme"
+
+[scope]
+included = [
+  "Case identity",
+  "Opinion source metadata",
+  "Initial claim and holding records",
+  "Initial citation records",
+  "Initial provenance records",
+]
+
+excluded = [
+  "Comprehensive later-treatment history",
+  "Full legal interpretation",
+  "Authority ranking",
+  "Legal advice",
+]

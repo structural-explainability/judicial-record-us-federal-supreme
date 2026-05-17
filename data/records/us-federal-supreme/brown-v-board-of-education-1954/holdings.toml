@@ -1,0 +1,14 @@
+schema = "judicial-record-part-holdings-1"
+
+[[holdings]]
+id = "HOLDING.BROWN.001"
+record_slug = "brown-v-board-of-education-1954"
+source_id = "SOURCE.US.SCOTUS.BROWN_V_BOARD_1954.OFFICIAL_OPINION"
+source_span_id = "SPAN.BROWN.OPINION.003"
+status = "draft"
+text = "Racial segregation in public education violates the Equal Protection Clause of the Fourteenth Amendment."
+claim_ids = [
+  "CLAIM.BROWN.001",
+  "CLAIM.BROWN.002",
+]
+notes = "Initial holding summary for curation; not an authoritative legal restatement."

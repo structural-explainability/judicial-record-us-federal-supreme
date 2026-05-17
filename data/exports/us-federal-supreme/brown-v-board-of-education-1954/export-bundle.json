@@ -1,0 +1,222 @@
+{
+  "jurisdiction": {
+    "country": "us",
+    "institution": "supreme-court",
+    "level": "federal",
+    "slug": "us-federal-supreme"
+  },
+  "record": {
+    "parts": {
+      "citations": {
+        "citations": [
+          {
+            "citation_text": "163 U.S. 537",
+            "citation_type": "case",
+            "cited_work": "Plessy v. Ferguson",
+            "id": "CITATION.BROWN.001",
+            "notes": "Included as an initial known cited or relevant precedent; verify exact citation context in the source text.",
+            "record_slug": "brown-v-board-of-education-1954",
+            "source_id": "SOURCE.US.SCOTUS.BROWN_V_BOARD_1954.OFFICIAL_OPINION",
+            "status": "draft"
+          },
+          {
+            "citation_text": "U.S. Const. amend. XIV",
+            "citation_type": "constitutional-provision",
+            "cited_work": "Fourteenth Amendment",
+            "id": "CITATION.BROWN.002",
+            "notes": "Constitutional provision associated with the decision.",
+            "record_slug": "brown-v-board-of-education-1954",
+            "source_id": "SOURCE.US.SCOTUS.BROWN_V_BOARD_1954.OFFICIAL_OPINION",
+            "status": "draft"
+          }
+        ],
+        "schema": "judicial-record-part-citations-1"
+      },
+      "claims": {
+        "claims": [
+          {
+            "claim_type": "judicial-claim",
+            "id": "CLAIM.BROWN.001",
+            "notes": "Initial draft claim from the opinion; source span must be verified against the selected source text.",
+            "record_slug": "brown-v-board-of-education-1954",
+            "source_id": "SOURCE.US.SCOTUS.BROWN_V_BOARD_1954.OFFICIAL_OPINION",
+            "source_span_id": "SPAN.BROWN.OPINION.001",
+            "status": "draft",
+            "text": "Separate educational facilities are inherently unequal."
+          },
+          {
+            "claim_type": "constitutional-claim",
+            "id": "CLAIM.BROWN.002",
+            "notes": "Draft wording; verify against source text before treating as curated.",
+            "record_slug": "brown-v-board-of-education-1954",
+            "source_id": "SOURCE.US.SCOTUS.BROWN_V_BOARD_1954.OFFICIAL_OPINION",
+            "source_span_id": "SPAN.BROWN.OPINION.002",
+            "status": "draft",
+            "text": "Segregation of children in public schools solely on the basis of race deprives children of equal educational opportunity."
+          }
+        ],
+        "schema": "judicial-record-part-claims-1"
+      },
+      "dependencies": {
+        "dependencies": [
+          {
+            "citation_id": "CITATION.BROWN.002",
+            "dependency_type": "constitutional-authority",
+            "id": "DEPENDENCY.BROWN.001",
+            "notes": "Declares the Fourteenth Amendment as a source dependency for the holding record.",
+            "record_slug": "brown-v-board-of-education-1954",
+            "source_id": "SOURCE.US.SCOTUS.BROWN_V_BOARD_1954.OFFICIAL_OPINION",
+            "status": "draft",
+            "supports": [
+              "HOLDING.BROWN.001"
+            ]
+          },
+          {
+            "citation_id": "CITATION.BROWN.001",
+            "dependency_type": "precedent-context",
+            "id": "DEPENDENCY.BROWN.002",
+            "notes": "Included as contextual precedent relation pending source-span verification.",
+            "record_slug": "brown-v-board-of-education-1954",
+            "source_id": "SOURCE.US.SCOTUS.BROWN_V_BOARD_1954.OFFICIAL_OPINION",
+            "status": "draft",
+            "supports": []
+          }
+        ],
+        "schema": "judicial-record-part-dependencies-1"
+      },
+      "holdings": {
+        "holdings": [
+          {
+            "claim_ids": [
+              "CLAIM.BROWN.001",
+              "CLAIM.BROWN.002"
+            ],
+            "id": "HOLDING.BROWN.001",
+            "notes": "Initial holding summary for curation; not an authoritative legal restatement.",
+            "record_slug": "brown-v-board-of-education-1954",
+            "source_id": "SOURCE.US.SCOTUS.BROWN_V_BOARD_1954.OFFICIAL_OPINION",
+            "source_span_id": "SPAN.BROWN.OPINION.003",
+            "status": "draft",
+            "text": "Racial segregation in public education violates the Equal Protection Clause of the Fourteenth Amendment."
+          }
+        ],
+        "schema": "judicial-record-part-holdings-1"
+      },
+      "later_treatment": {
+        "later_treatment": [
+          {
+            "id": "TREATMENT.BROWN.001",
+            "notes": "Initial later-treatment entry. Relationship type should be refined during curation.",
+            "record_slug": "brown-v-board-of-education-1954",
+            "status": "draft",
+            "treated_record": "JR.US.SCOTUS.BROWN_V_BOARD_1954",
+            "treating_case_citation": "349 U.S. 294",
+            "treating_case_name": "Brown v. Board of Education II",
+            "treating_year": "1955",
+            "treatment_type": "implementation-remedy"
+          }
+        ],
+        "schema": "judicial-record-part-later-treatment-1"
+      },
+      "provenance": {
+        "provenance": [
+          {
+            "curator_note": "Initial case identity fields drafted from common public citation metadata.",
+            "id": "PROVENANCE.BROWN.001",
+            "method": "manual-curation",
+            "record_part": "record",
+            "record_slug": "brown-v-board-of-education-1954",
+            "status": "draft"
+          },
+          {
+            "curator_note": "Initial claims are draft summaries and require source-span verification.",
+            "id": "PROVENANCE.BROWN.002",
+            "method": "manual-curation",
+            "record_part": "claims",
+            "record_slug": "brown-v-board-of-education-1954",
+            "status": "draft"
+          },
+          {
+            "curator_note": "Initial holding is a non-authoritative curator summary for testing record structure.",
+            "id": "PROVENANCE.BROWN.003",
+            "method": "manual-curation",
+            "record_part": "holdings",
+            "record_slug": "brown-v-board-of-education-1954",
+            "status": "draft"
+          }
+        ],
+        "schema": "judicial-record-part-provenance-1"
+      },
+      "record": {
+        "case": {
+          "case_name": "Brown v. Board of Education",
+          "citation": "347 U.S. 483",
+          "court": "Supreme Court of the United States",
+          "decision_year": "1954",
+          "jurisdiction": "us-federal-supreme",
+          "short_name": "Brown"
+        },
+        "record_identity": {
+          "implementation": "us-federal-supreme",
+          "record_family": "judicial-record",
+          "record_id": "JR.US.SCOTUS.BROWN_V_BOARD_1954"
+        },
+        "record_slug": "brown-v-board-of-education-1954",
+        "record_status": "draft",
+        "schema": "judicial-record-part-record-1",
+        "scope": {
+          "excluded": [
+            "Comprehensive later-treatment history",
+            "Full legal interpretation",
+            "Authority ranking",
+            "Legal advice"
+          ],
+          "included": [
+            "Case identity",
+            "Opinion source metadata",
+            "Initial claim and holding records",
+            "Initial citation records",
+            "Initial provenance records"
+          ]
+        }
+      },
+      "sources": {
+        "schema": "judicial-record-part-sources-1",
+        "source_paths": {
+          "normalized_path": "data/sources/normalized/us-federal-supreme/brown-v-board-of-education-1954/official-opinion.toml",
+          "raw_path": "data/sources/raw/us-federal-supreme/brown-v-board-of-education-1954/official-opinion.txt"
+        },
+        "sources": [
+          {
+            "citation": "347 U.S. 483",
+            "decision_year": "1954",
+            "external_urls": [
+              {
+                "label": "CourtListener",
+                "url": ""
+              },
+              {
+                "label": "Supreme Court",
+                "url": ""
+              }
+            ],
+            "id": "SOURCE.US.SCOTUS.BROWN_V_BOARD_1954.OFFICIAL_OPINION",
+            "record_slug": "brown-v-board-of-education-1954",
+            "source_authority": "Supreme Court of the United States",
+            "source_title": "Brown v. Board of Education",
+            "source_type": "judicial-opinion",
+            "status": "planned"
+          }
+        ]
+      }
+    },
+    "slug": "brown-v-board-of-education-1954"
+  },
+  "repository": {
+    "implementation": "us-federal-supreme",
+    "name": "judicial-record-us-federal-supreme",
+    "record_family": "judicial-record",
+    "version": "0.1.0"
+  },
+  "schema": "judicial-record-export-bundle-1"
+}

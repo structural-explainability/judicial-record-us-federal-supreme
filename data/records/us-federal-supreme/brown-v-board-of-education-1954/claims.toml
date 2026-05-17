@@ -1,0 +1,21 @@
+schema = "judicial-record-part-claims-1"
+
+[[claims]]
+id = "CLAIM.BROWN.001"
+record_slug = "brown-v-board-of-education-1954"
+source_id = "SOURCE.US.SCOTUS.BROWN_V_BOARD_1954.OFFICIAL_OPINION"
+source_span_id = "SPAN.BROWN.OPINION.001"
+claim_type = "judicial-claim"
+status = "draft"
+text = "Separate educational facilities are inherently unequal."
+notes = "Initial draft claim from the opinion; source span must be verified against the selected source text."
+
+[[claims]]
+id = "CLAIM.BROWN.002"
+record_slug = "brown-v-board-of-education-1954"
+source_id = "SOURCE.US.SCOTUS.BROWN_V_BOARD_1954.OFFICIAL_OPINION"
+source_span_id = "SPAN.BROWN.OPINION.002"
+claim_type = "constitutional-claim"
+status = "draft"
+text = "Segregation of children in public schools solely on the basis of race deprives children of equal educational opportunity."
+notes = "Draft wording; verify against source text before treating as curated."

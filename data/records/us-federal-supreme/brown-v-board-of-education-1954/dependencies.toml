@@ -1,0 +1,23 @@
+schema = "judicial-record-part-dependencies-1"
+
+[[dependencies]]
+id = "DEPENDENCY.BROWN.001"
+record_slug = "brown-v-board-of-education-1954"
+source_id = "SOURCE.US.SCOTUS.BROWN_V_BOARD_1954.OFFICIAL_OPINION"
+citation_id = "CITATION.BROWN.002"
+dependency_type = "constitutional-authority"
+status = "draft"
+supports = [
+  "HOLDING.BROWN.001",
+]
+notes = "Declares the Fourteenth Amendment as a source dependency for the holding record."
+
+[[dependencies]]
+id = "DEPENDENCY.BROWN.002"
+record_slug = "brown-v-board-of-education-1954"
+source_id = "SOURCE.US.SCOTUS.BROWN_V_BOARD_1954.OFFICIAL_OPINION"
+citation_id = "CITATION.BROWN.001"
+dependency_type = "precedent-context"
+status = "draft"
+supports = []
+notes = "Included as contextual precedent relation pending source-span verification."

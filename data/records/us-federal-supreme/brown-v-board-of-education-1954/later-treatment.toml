@@ -1,0 +1,12 @@
+schema = "judicial-record-part-later-treatment-1"
+
+[[later_treatment]]
+id = "TREATMENT.BROWN.001"
+record_slug = "brown-v-board-of-education-1954"
+treated_record = "JR.US.SCOTUS.BROWN_V_BOARD_1954"
+treating_case_name = "Brown v. Board of Education II"
+treating_case_citation = "349 U.S. 294"
+treating_year = "1955"
+treatment_type = "implementation-remedy"
+status = "draft"
+notes = "Initial later-treatment entry. Relationship type should be refined during curation."

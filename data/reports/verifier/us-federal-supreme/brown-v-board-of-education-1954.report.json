@@ -1,0 +1,33 @@
+{
+  "checks": [
+    {
+      "id": "LOCAL.EXPORT_BUNDLE.PRESENT",
+      "message": "Export bundle exists and is valid JSON.",
+      "status": "passed"
+    },
+    {
+      "id": "LOCAL.VERIFIER.WIRING",
+      "message": "External judicial-record verifier has not yet been wired into this implementation repository.",
+      "status": "pending"
+    }
+  ],
+  "export_bundle": {
+    "path": "data\\exports\\us-federal-supreme\\brown-v-board-of-education-1954\\export-bundle.json",
+    "schema": "judicial-record-export-bundle-1"
+  },
+  "jurisdiction": {
+    "country": "us",
+    "institution": "supreme-court",
+    "level": "federal",
+    "slug": "us-federal-supreme"
+  },
+  "record_slug": "brown-v-board-of-education-1954",
+  "repository": {
+    "implementation": "us-federal-supreme",
+    "name": "judicial-record-us-federal-supreme",
+    "record_family": "judicial-record",
+    "version": "0.1.0"
+  },
+  "schema": "judicial-record-verifier-report-placeholder-1",
+  "status": "placeholder"
+}

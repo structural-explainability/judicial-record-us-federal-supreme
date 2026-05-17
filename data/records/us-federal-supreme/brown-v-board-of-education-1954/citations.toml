@@ -1,0 +1,21 @@
+schema = "judicial-record-part-citations-1"
+
+[[citations]]
+id = "CITATION.BROWN.001"
+record_slug = "brown-v-board-of-education-1954"
+source_id = "SOURCE.US.SCOTUS.BROWN_V_BOARD_1954.OFFICIAL_OPINION"
+cited_work = "Plessy v. Ferguson"
+citation_text = "163 U.S. 537"
+citation_type = "case"
+status = "draft"
+notes = "Included as an initial known cited or relevant precedent; verify exact citation context in the source text."
+
+[[citations]]
+id = "CITATION.BROWN.002"
+record_slug = "brown-v-board-of-education-1954"
+source_id = "SOURCE.US.SCOTUS.BROWN_V_BOARD_1954.OFFICIAL_OPINION"
+cited_work = "Fourteenth Amendment"
+citation_text = "U.S. Const. amend. XIV"
+citation_type = "constitutional-provision"
+status = "draft"
+notes = "Constitutional provision associated with the decision."

@@ -1,0 +1,23 @@
+schema = "judicial-record-part-sources-1"
+
+[[sources]]
+id = "SOURCE.US.SCOTUS.BROWN_V_BOARD_1954.OFFICIAL_OPINION"
+record_slug = "brown-v-board-of-education-1954"
+source_type = "judicial-opinion"
+source_title = "Brown v. Board of Education"
+source_authority = "Supreme Court of the United States"
+citation = "347 U.S. 483"
+decision_year = "1954"
+status = "planned"
+
+[source_paths]
+raw_path = "data/sources/raw/us-federal-supreme/brown-v-board-of-education-1954/official-opinion.txt"
+normalized_path = "data/sources/normalized/us-federal-supreme/brown-v-board-of-education-1954/official-opinion.toml"
+
+[[sources.external_urls]]
+label = "CourtListener"
+url = ""
+
+[[sources.external_urls]]
+label = "Supreme Court"
+url = ""

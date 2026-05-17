@@ -1,0 +1,28 @@
+{
+  "jurisdiction": {
+    "country": "us",
+    "institution": "supreme-court",
+    "level": "federal",
+    "slug": "us-federal-supreme"
+  },
+  "record": {
+    "parts": {
+      "citations": {},
+      "claims": {},
+      "dependencies": {},
+      "holdings": {},
+      "later_treatment": {},
+      "provenance": {},
+      "record": {},
+      "sources": {}
+    },
+    "slug": "schuette-v-coalition-2014"
+  },
+  "repository": {
+    "implementation": "us-federal-supreme",
+    "name": "judicial-record-us-federal-supreme",
+    "record_family": "judicial-record",
+    "version": "0.1.0"
+  },
+  "schema": "judicial-record-export-bundle-1"
+}

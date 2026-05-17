@@ -1,0 +1,49 @@
+schema = "judicial-record-source-index-1"
+
+[repository]
+name = "judicial-record-us-federal-supreme"
+record_family = "judicial-record"
+implementation = "us-federal-supreme"
+jurisdiction = "us-federal-supreme"
+
+[[sources]]
+id = "SOURCE.US.SCOTUS.BROWN_V_BOARD_1954.OFFICIAL_OPINION"
+record_slug = "brown-v-board-of-education-1954"
+case_name = "Brown v. Board of Education"
+decision_year = "1954"
+source_type = "judicial-opinion"
+source_authority = "Supreme Court of the United States"
+citation = "347 U.S. 483"
+source_status = "planned"
+raw_path = "data/sources/raw/us-federal-supreme/brown-v-board-of-education-1954/official-opinion.txt"
+normalized_path = "data/sources/normalized/us-federal-supreme/brown-v-board-of-education-1954/official-opinion.toml"
+notes = "Initial source entry. URLs and local source files should be filled when ingestion begins."
+
+[[sources.external_urls]]
+label = "CourtListener"
+url = ""
+
+[[sources.external_urls]]
+label = "Supreme Court"
+url = ""
+
+[[sources]]
+id = "SOURCE.US.SCOTUS.SCHUETTE_V_COALITION_2014.OFFICIAL_OPINION"
+record_slug = "schuette-v-coalition-2014"
+case_name = "Schuette v. Coalition to Defend Affirmative Action"
+decision_year = "2014"
+source_type = "judicial-opinion"
+source_authority = "Supreme Court of the United States"
+citation = "572 U.S. 291"
+source_status = "planned"
+raw_path = "data/sources/raw/us-federal-supreme/schuette-v-coalition-2014/official-opinion.txt"
+normalized_path = "data/sources/normalized/us-federal-supreme/schuette-v-coalition-2014/official-opinion.toml"
+notes = "Initial source entry. URLs and local source files should be filled when ingestion begins."
+
+[[sources.external_urls]]
+label = "CourtListener"
+url = ""
+
+[[sources.external_urls]]
+label = "Supreme Court"
+url = ""

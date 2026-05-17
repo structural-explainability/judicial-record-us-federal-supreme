@@ -1,0 +1,25 @@
+schema = "judicial-record-part-provenance-1"
+
+[[provenance]]
+id = "PROVENANCE.BROWN.001"
+record_slug = "brown-v-board-of-education-1954"
+record_part = "record"
+method = "manual-curation"
+status = "draft"
+curator_note = "Initial case identity fields drafted from common public citation metadata."
+
+[[provenance]]
+id = "PROVENANCE.BROWN.002"
+record_slug = "brown-v-board-of-education-1954"
+record_part = "claims"
+method = "manual-curation"
+status = "draft"
+curator_note = "Initial claims are draft summaries and require source-span verification."
+
+[[provenance]]
+id = "PROVENANCE.BROWN.003"
+record_slug = "brown-v-board-of-education-1954"
+record_part = "holdings"
+method = "manual-curation"
+status = "draft"
+curator_note = "Initial holding is a non-authoritative curator summary for testing record structure."
